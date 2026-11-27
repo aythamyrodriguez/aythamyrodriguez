@@ -4,7 +4,7 @@
 
 📍 Gran Canaria · 💼 [Portafolio](https://aythamyrodriguez.github.io) · 🌐 [aythamyrodriguez.com](https://www.aythamyrodriguez.com) · ✉️ echeromi@gmail.com
 
-Llevo 20 años en instalaciones eléctricas y fotovoltaicas, gestionando equipos de más de 20 personas. Desde 2026 aplico IA a negocios reales con **CanarIA Solutions**: sistemas que captan clientes, los atienden por WhatsApp 24/7 y hacen el seguimiento solos. También construyo productos SaaS dirigiendo agentes de programación (**Claude Code** y **Codex**), con tests, seguridad multiempresa y trabajo por fases.
+Soy técnico eléctrico y fotovoltaico y he gestionado equipos de más de 20 personas, tras más de 20 años de trayectoria profesional (incluidos 12 en Defensa). Desde 2026 aplico IA a negocios reales con **CanarIA Solutions**: sistemas que captan clientes, los atienden por WhatsApp 24/7 y hacen el seguimiento solos. También construyo productos SaaS dirigiendo agentes de programación (**Claude Code** y **Codex**), con tests, seguridad multiempresa y trabajo por fases.
 
 ---
 
